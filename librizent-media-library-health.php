@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Librizent - Media Library Health
+ * Plugin Name:       Librizent – Media Library Audit & Missing Alt Text Finder
  * Description:       Find and understand hidden problems in your WordPress Media Library.
  * Version:           1.0.2
  * Requires at least: 6.4
